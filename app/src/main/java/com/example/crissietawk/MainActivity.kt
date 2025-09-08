@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             CrissieTawkTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "CrissieTawk",
+                        name = "CrissieTawk & MarianeElias",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello Crissie!",
+        text = "Hello Crissie & Mariane!",
         modifier = modifier
     )
 }
@@ -42,6 +42,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     CrissieTawkTheme {
-        Greeting("CrissieTawk")
+        Greeting("CrissieTawk & Mariane Elias")
     }
 }
